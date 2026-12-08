@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "description": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.",
+    "date": "2026-12-08T07:36:42Z",
+    "topics": [
+      "ai",
+      "github-copilot"
+    ]
+  },
+  {
     "url": "https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion/",
     "title": "Route and orchestrate models with GitHub Copilot Fusion - GitHub Changelog",
     "description": "GitHub Copilot Fusion is generally available. Instead of picking a model for each task, choose Copilot Fusion and let Copilot intelligently route and orchestrate which models it uses for you.…",
