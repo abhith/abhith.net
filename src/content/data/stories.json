@@ -1,5 +1,37 @@
 [
   {
+    "url": "https://blog.elmah.io/swagger-vs-scalar-a-comprehensive-comparison-for-asp-net-core-developers/",
+    "title": "Swagger vs. Scalar: A comparison for ASP.NET Core developers",
+    "description": "Swagger UI used to come bundled with every new ASP.NET Core Web API project. Recent .NET versions replaced it with a bare OpenAPI document, leaving you to pick your own documentation UI, and Scalar has become one of the most popular choices. This post compares Swagger and Scalar, and walks through setting up each one in .NET 10.",
+    "date": "2026-12-25T14:50:59Z",
+    "topics": [
+      "aspnet-core",
+      "dotnet",
+      "api"
+    ]
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/proton-launches-free-standalone-cross-platform-authenticator-app/",
+    "title": "Proton launches free standalone cross-platform Authenticator app",
+    "description": "Proton has launched Proton Authenticator, a free standalone two-factor authentication (2FA) application for Windows, macOS, Linux, Android, and iOS, with end-to-end encrypted sync, import/export, and no Proton account required.",
+    "date": "2026-12-25T14:50:59Z",
+    "topics": [
+      "security",
+      "privacy"
+    ]
+  },
+  {
+    "url": "https://search.app/mCqvX",
+    "title": "Copilot Spaces supports adding entire repositories - The GitHub Blog",
+    "description": "You can now add entire repositories to Copilot Spaces, for exploring unfamiliar codebases or getting comprehensive context across a project, alongside a refreshed Spaces navigation and management experience.",
+    "date": "2026-12-25T14:50:59Z",
+    "topics": [
+      "github",
+      "github-copilot",
+      "ai"
+    ]
+  },
+  {
     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
     "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
     "description": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.",
