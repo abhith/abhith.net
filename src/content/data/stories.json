@@ -1,5 +1,39 @@
 [
   {
+    "url": "https://www.josephguadagno.net/2025/08/23/my-jetbrains-rider-plugins-august-2025-edition",
+    "title": "My JetBrains Rider Plugins—August 2025 Edition - JosephGuadagno.net",
+    "description": "An updated list of JetBrains Rider plugins used for day-to-day .NET and Azure development, presenting and blogging, covering general development, AI tools, Aspire and Azure, plus plugins dropped because their features are now built into the IDE.",
+    "date": "2026-12-26T14:52:09Z",
+    "topics": [
+      "jetbrains",
+      "ide",
+      "dotnet"
+    ]
+  },
+  {
+    "url": "https://www.milanjovanovic.tech/blog/vertical-slice-architecture-is-easier-than-you-think",
+    "title": "Vertical Slice Architecture Is Easier Than You Think",
+    "description": "Vertical Slice Architecture organizes a .NET application around business features instead of technical layers, grouping each use case's endpoint, handler and validation in one folder. The post builds a self-contained data export feature in C# and suggests adopting slices incrementally for new features.",
+    "date": "2026-12-26T14:52:09Z",
+    "topics": [
+      "dotnet",
+      "c-sharp",
+      "design-patterns"
+    ]
+  },
+  {
+    "url": "https://blog.xeynergy.com/what-is-microsoft-markitdown-and-why-it-matters-da775f74bdaa",
+    "title": "What is Microsoft MarkItDown and Why It Matters?",
+    "description": "Microsoft MarkItDown converts PDFs, Office documents, images and audio into structured Markdown for use with LLMs, preserving headings, tables and lists. The post covers installation, document and chatbot use cases, plugins, and limitations with scanned PDFs and complex formatting.",
+    "date": "2026-12-26T14:52:09Z",
+    "topics": [
+      "microsoft",
+      "ai",
+      "open-source",
+      "documentation"
+    ]
+  },
+  {
     "url": "https://blog.elmah.io/swagger-vs-scalar-a-comprehensive-comparison-for-asp-net-core-developers/",
     "title": "Swagger vs. Scalar: A comparison for ASP.NET Core developers",
     "description": "Swagger UI used to come bundled with every new ASP.NET Core Web API project. Recent .NET versions replaced it with a bare OpenAPI document, leaving you to pick your own documentation UI, and Scalar has become one of the most popular choices. This post compares Swagger and Scalar, and walks through setting up each one in .NET 10.",
