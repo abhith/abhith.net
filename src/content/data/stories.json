@@ -1,5 +1,40 @@
 [
   {
+    "url": "https://thehackernews.com/2025/10/cometjacking-one-click-can-turn.html?m=1",
+    "title": "CometJacking: One Click Can Turn Perplexity's Comet AI Browser Into a Data Thief",
+    "description": "LayerX researchers disclosed CometJacking, a prompt-injection attack where a crafted link instructs Perplexity's Comet AI browser to pull data from connected services such as Gmail and Calendar, Base64-encode it, and send it to an attacker-controlled endpoint. Perplexity classified the findings as having no security impact.",
+    "date": "2026-12-27T14:51:35Z",
+    "topics": [
+      "security",
+      "ai",
+      "privacy"
+    ]
+  },
+  {
+    "url": "https://blog.jetbrains.com/dotnet/2025/10/06/9-resharper-features-every-dotnet-developer-should-know/",
+    "title": "9 ReSharper Features Every .NET Developer Should Know | The .NET Tools Blog",
+    "description": "A tour of nine ReSharper features for .NET developers in Visual Studio, including initial-letter and contextual navigation, recent locations, extend selection, structural code moves, C# migration quick-fixes, postfix templates, code-style configuration, and project- and file-level refactorings.",
+    "date": "2026-12-27T14:51:35Z",
+    "topics": [
+      "jetbrains",
+      "dotnet",
+      "ide",
+      "visual-studio"
+    ]
+  },
+  {
+    "url": "https://devblogs.microsoft.com/visualstudio/roadmap-for-ai-in-visual-studio-october/",
+    "title": "Roadmap for AI in Visual Studio (October) - Visual Studio Blog",
+    "description": "Microsoft's October roadmap for AI in Visual Studio covers bringing remote agents such as the GitHub Copilot coding agent into the IDE, new debugger and modernize agents, Agent Mode and Chat improvements, performance work, MCP spec and governance support, and expanded model access.",
+    "date": "2026-12-27T14:51:35Z",
+    "topics": [
+      "visual-studio",
+      "ai",
+      "github-copilot",
+      "microsoft"
+    ]
+  },
+  {
     "url": "https://www.josephguadagno.net/2025/08/23/my-jetbrains-rider-plugins-august-2025-edition",
     "title": "My JetBrains Rider Plugins—August 2025 Edition - JosephGuadagno.net",
     "description": "An updated list of JetBrains Rider plugins used for day-to-day .NET and Azure development, presenting and blogging, covering general development, AI tools, Aspire and Azure, plus plugins dropped because their features are now built into the IDE.",
