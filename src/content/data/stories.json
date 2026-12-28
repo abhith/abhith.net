@@ -1,5 +1,39 @@
 [
   {
+    "url": "https://blog.jetbrains.com/research/2025/10/state-of-developer-ecosystem-2025/",
+    "title": "The State of Developer Ecosystem 2025: Coding in the Age of AI, New Productivity Metrics, and Changing Realities | The Research Blog",
+    "description": "JetBrains' 2025 Developer Ecosystem Survey, based on 24,534 developers across 194 countries, found 85% regularly use AI tools for coding and 62% rely on at least one AI coding assistant, agent or editor. It also covers TypeScript, Rust and Go gaining ground, and a shift from purely technical metrics toward broader developer productivity measures.",
+    "date": "2026-12-28T14:52:59Z",
+    "topics": [
+      "jetbrains",
+      "ai",
+      "developer-tools",
+      "software-development"
+    ]
+  },
+  {
+    "url": "https://aws.amazon.com/message/12721/?ref=thestack.technology",
+    "title": "Summary of the AWS Service Event in the Northern Virginia (US-EAST-1) Region",
+    "description": "AWS's post-mortem of the December 7, 2021 US-EAST-1 disruption: an automated capacity-scaling activity triggered a surge of connection attempts that congested the networking devices between AWS's internal and main networks, impairing internal DNS, monitoring and control-plane APIs for services such as EC2. It details the timeline, service impact and remediations to prevent recurrence.",
+    "date": "2026-12-28T14:52:59Z",
+    "topics": [
+      "aws",
+      "post-mortems",
+      "devops"
+    ]
+  },
+  {
+    "url": "https://youtube.com/watch?v=LE758TvUE5c&si=2Spz3fG2ahFM-zXS",
+    "title": "This .NET security issue is scary",
+    "description": "Ed Andersen's October 23, 2025 video on CVE-2025-55315, a request-smuggling flaw in .NET described as carrying the highest CVSS score issued for a .NET security issue. It covers how dangerous it is, why to patch right away, whether Azure App Service is patched, and a HeroDevs reproduction example.",
+    "date": "2026-12-28T14:52:59Z",
+    "topics": [
+      "dotnet",
+      "security",
+      "aspnet-core"
+    ]
+  },
+  {
     "url": "https://thehackernews.com/2025/10/cometjacking-one-click-can-turn.html?m=1",
     "title": "CometJacking: One Click Can Turn Perplexity's Comet AI Browser Into a Data Thief",
     "description": "LayerX researchers disclosed CometJacking, a prompt-injection attack where a crafted link instructs Perplexity's Comet AI browser to pull data from connected services such as Gmail and Calendar, Base64-encode it, and send it to an attacker-controlled endpoint. Perplexity classified the findings as having no security impact.",
