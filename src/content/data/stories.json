@@ -1,5 +1,41 @@
 [
   {
+    "url": "https://medium.com/@michaelhenderson/jetbrains-built-a-way-to-actually-measure-ai-coding-tools-finally-f926662020d0",
+    "title": "JetBrains Built a Way to Actually Measure AI Coding Tools (Finally)",
+    "description": "Michael Henderson looks at JetBrains' Developer Productivity AI Arena (DPAI Arena), launched October 28, 2025 as an open, vendor-neutral benchmarking platform for AI coding tools, with plans to contribute it to the Linux Foundation for community governance.",
+    "date": "2026-12-29T14:52:44Z",
+    "topics": [
+      "jetbrains",
+      "ai",
+      "developer-tools",
+      "software-development"
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes",
+    "title": "Visual Studio 2026 Release Notes | Microsoft Learn",
+    "description": "Microsoft's release notes for Visual Studio 2026, covering the December update (18.13) and earlier versions, including IDE and productivity improvements, GitHub Copilot changes, security advisories and bug fixes.",
+    "date": "2026-12-29T14:52:44Z",
+    "topics": [
+      "visual-studio",
+      "microsoft",
+      "ide",
+      "github-copilot"
+    ]
+  },
+  {
+    "url": "https://marketplace.visualstudio.com/items?itemName=MadsKristensen.GitHubNode",
+    "title": "GitHub Node - Visual Studio Marketplace",
+    "description": "Mads Kristensen's Visual Studio extension adds GitHub, optional Claude and Agents, and MCP Servers nodes to Solution Explorer, for managing AI customization files, GitHub-specific files and Model Context Protocol server configurations without leaving Visual Studio.",
+    "date": "2026-12-29T14:52:44Z",
+    "topics": [
+      "visual-studio",
+      "github",
+      "developer-tools",
+      "ai"
+    ]
+  },
+  {
     "url": "https://blog.jetbrains.com/research/2025/10/state-of-developer-ecosystem-2025/",
     "title": "The State of Developer Ecosystem 2025: Coding in the Age of AI, New Productivity Metrics, and Changing Realities | The Research Blog",
     "description": "JetBrains' 2025 Developer Ecosystem Survey, based on 24,534 developers across 194 countries, found 85% regularly use AI tools for coding and 62% rely on at least one AI coding assistant, agent or editor. It also covers TypeScript, Rust and Go gaining ground, and a shift from purely technical metrics toward broader developer productivity measures.",
