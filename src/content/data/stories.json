@@ -1,5 +1,39 @@
 [
   {
+    "url": "https://javascript.plainenglish.io/we-have-400-npm-packages-our-bundle-is-6mb-b7c97fd813d3",
+    "title": "We Have 400 npm Packages. Our Bundle Is 6MB. | by CodePulse | Jan, 2026 | JavaScript in Plain English",
+    "description": "A React app's production bundle reached 6.2MB with around 400 npm packages; this walkthrough traces the bloat to broad imports of lodash, moment, MUI and react-icons, and the three-day cleanup that cut it to 1.1MB.",
+    "date": "2026-12-30T14:51:11Z",
+    "topics": [
+      "javascript",
+      "react",
+      "software-development"
+    ]
+  },
+  {
+    "url": "https://www.tensorlake.ai/blog/gpt5.2-codex-high-vs-opus-4.5-vs-gemini-3-pro",
+    "title": "OpenAI GPT-5.2-Codex (high) vs. Claude Opus 4.5 vs. Gemini 3 Pro: Real-World Coding comparison | Tensorlake",
+    "description": "Tensorlake tested GPT-5.2-Codex (high), Claude Opus 4.5 and Gemini 3 Pro on real coding tasks in an 8K+ star repository, comparing code quality, reliability, cost and speed; Opus 4.5 was the most consistent, Codex slower but strong, and Gemini the most efficient.",
+    "date": "2026-12-30T14:51:11Z",
+    "topics": [
+      "ai",
+      "developer-tools",
+      "software-development"
+    ]
+  },
+  {
+    "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/run-playwright-tests-on-cloud-browsers-using-playwright-workspaces/4487103",
+    "title": "Run Playwright Tests on Azure Playwright Testing Service (Preview)",
+    "description": "A hands-on guide to Azure Playwright Testing Service (Preview) and Playwright Workspaces: setting up a workspace in the Azure Portal, configuring a TypeScript Playwright project, running UI and API tests on cloud-hosted browsers, and viewing reports and traces.",
+    "date": "2026-12-30T14:51:11Z",
+    "topics": [
+      "azure",
+      "playwright",
+      "testing",
+      "microsoft"
+    ]
+  },
+  {
     "url": "https://medium.com/@michaelhenderson/jetbrains-built-a-way-to-actually-measure-ai-coding-tools-finally-f926662020d0",
     "title": "JetBrains Built a Way to Actually Measure AI Coding Tools (Finally)",
     "description": "Michael Henderson looks at JetBrains' Developer Productivity AI Arena (DPAI Arena), launched October 28, 2025 as an open, vendor-neutral benchmarking platform for AI coding tools, with plans to contribute it to the Linux Foundation for community governance.",
