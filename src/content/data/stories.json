@@ -1,5 +1,38 @@
 [
   {
+    "url": "https://blog.jetbrains.com/ai/2026/01/acp-agent-registry/",
+    "title": "ACP Agent Registry Is Live: Find and Connect AI Coding Agents in Your JetBrains IDE | The JetBrains AI Blog",
+    "description": "JetBrains and Zed launched the ACP Agent Registry, a directory of AI coding agents integrated into JetBrains IDEs and Zed, letting developers discover, install and switch agents such as Gemini CLI, Claude Code and GitHub Copilot without manual configuration.",
+    "date": "2026-12-31T14:51:04Z",
+    "topics": [
+      "ai",
+      "jetbrains",
+      "developer-tools"
+    ]
+  },
+  {
+    "url": "https://openai.com/index/introducing-gpt-5-3-codex/",
+    "title": "Introducing GPT-5.3-Codex | OpenAI",
+    "description": "OpenAI introduced GPT-5.3-Codex, combining GPT-5.2-Codex coding performance with GPT-5.2 reasoning at 25% faster speed, with reported gains on SWE-Bench Pro, Terminal-Bench 2.0 and OSWorld-Verified for long-running agentic tasks.",
+    "date": "2026-12-31T14:51:04Z",
+    "topics": [
+      "ai",
+      "developer-tools",
+      "software-development"
+    ]
+  },
+  {
+    "url": "https://metadataconsulting.blogspot.com/2026/03/What-is-the-Windows-Clipboard.html",
+    "title": "What is the Windows Clipboard?",
+    "description": "An explainer on the Windows clipboard: copied data lives in RAM in multiple registered formats with delayed rendering, is isolated to the user session, and is accessed through Win32 APIs, including standard formats such as CF_UNICODETEXT and CF_HDROP.",
+    "date": "2026-12-31T14:51:04Z",
+    "topics": [
+      "windows",
+      "good-to-know",
+      "microsoft"
+    ]
+  },
+  {
     "url": "https://javascript.plainenglish.io/we-have-400-npm-packages-our-bundle-is-6mb-b7c97fd813d3",
     "title": "We Have 400 npm Packages. Our Bundle Is 6MB. | by CodePulse | Jan, 2026 | JavaScript in Plain English",
     "description": "A React app's production bundle reached 6.2MB with around 400 npm packages; this walkthrough traces the bloat to broad imports of lodash, moment, MUI and react-icons, and the three-day cleanup that cut it to 1.1MB.",
