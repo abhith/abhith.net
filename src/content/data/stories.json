@@ -1,5 +1,38 @@
 [
   {
+    "url": "https://cursor.com/blog/cursorbench",
+    "title": "How we compare model quality in Cursor · Cursor",
+    "description": "Cursor explains CursorBench, its internal eval suite built from real Cursor sessions, and how it combines offline benchmarks with online evals on live traffic to compare coding-agent model quality beyond public benchmarks.",
+    "date": "2027-01-01T14:51:07Z",
+    "topics": [
+      "ai",
+      "developer-tools",
+      "testing"
+    ]
+  },
+  {
+    "url": "https://techcommunity.microsoft.com/blog/microsoft365copilotblog/meet-the-updated-copilot-notebooks-experience-your-home-for-understanding-work-p/4501383",
+    "title": "Meet the updated Copilot Notebooks experience: Your home for understanding work, projects, and more | Microsoft Community Hub",
+    "description": "Microsoft announced general availability of the refreshed Copilot Notebooks experience in Microsoft 365 Copilot and OneNote, with a three-column layout, wider reference types, an Overview page, Quick create tools and sharing for team work.",
+    "date": "2027-01-01T14:51:07Z",
+    "topics": [
+      "ai",
+      "microsoft",
+      "productivity"
+    ]
+  },
+  {
+    "url": "https://vite.dev/blog/announcing-vite8",
+    "title": "Vite 8.0 is out!",
+    "description": "Vite 8 is stable, replacing its esbuild and Rollup dual-bundler setup with Rolldown as a single Rust-based bundler, with reported 10-30x faster builds, plugin compatibility, integrated devtools and tsconfig paths support.",
+    "date": "2027-01-01T14:51:07Z",
+    "topics": [
+      "javascript",
+      "vite",
+      "developer-tools"
+    ]
+  },
+  {
     "url": "https://blog.jetbrains.com/ai/2026/01/acp-agent-registry/",
     "title": "ACP Agent Registry Is Live: Find and Connect AI Coding Agents in Your JetBrains IDE | The JetBrains AI Blog",
     "description": "JetBrains and Zed launched the ACP Agent Registry, a directory of AI coding agents integrated into JetBrains IDEs and Zed, letting developers discover, install and switch agents such as Gemini CLI, Claude Code and GitHub Copilot without manual configuration.",
