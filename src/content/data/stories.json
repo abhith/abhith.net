@@ -1,5 +1,38 @@
 [
   {
+    "url": "https://developer.microsoft.com/blog/awesome-github-copilot-just-got-a-website-and-a-learning-hub-and-plugins",
+    "title": "Awesome GitHub Copilot just got a website, and a learning hub, and plugins! - Microsoft for Developers",
+    "description": "Microsoft announced a searchable Awesome GitHub Copilot website, a Learning Hub explaining customization concepts, and a plugin system, with the community repo now holding 600+ agents, skills, instructions, plugins, workflows and hooks, and serving as a default plugin marketplace for Copilot CLI and VS Code.",
+    "date": "2027-01-02T14:51:12Z",
+    "topics": [
+      "ai",
+      "github-copilot",
+      "developer-tools"
+    ]
+  },
+  {
+    "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-6-0/",
+    "title": "Announcing TypeScript 6.0 - TypeScript",
+    "description": "TypeScript 6.0 is the last release on the current JavaScript codebase and a bridge to the Go-based 7.0, aligning behavior for the native port while adding inference, subpath-import and module-resolution improvements.",
+    "date": "2027-01-02T14:51:12Z",
+    "topics": [
+      "typescript",
+      "javascript",
+      "developer-tools"
+    ]
+  },
+  {
+    "url": "https://devblogs.microsoft.com/dotnet/ten-months-with-cca-in-dotnet-runtime/",
+    "title": "Ten Months with Copilot Coding Agent in dotnet/runtime - .NET Blog",
+    "description": "The .NET team reports ten months using Copilot Coding Agent in dotnet/runtime: 878 PRs, 535 merged, with data on success rates, change sizes and lessons for assigning bounded, well-scoped tasks to an AI agent.",
+    "date": "2027-01-02T14:51:12Z",
+    "topics": [
+      "ai",
+      "github-copilot",
+      "dotnet"
+    ]
+  },
+  {
     "url": "https://cursor.com/blog/cursorbench",
     "title": "How we compare model quality in Cursor · Cursor",
     "description": "Cursor explains CursorBench, its internal eval suite built from real Cursor sessions, and how it combines offline benchmarks with online evals on live traffic to compare coding-agent model quality beyond public benchmarks.",
